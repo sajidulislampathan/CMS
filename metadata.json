@@ -1,0 +1,6 @@
+{
+  "name": "Creative Motion Studio (CMS)",
+  "description": "High-end website and interactive planner hub for Creative Motion Studio — offering Production House, Dance Academy, Studio Rentals, Influencer Brand Collabs, Photo Studios, and Acting/Modelling Schools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
